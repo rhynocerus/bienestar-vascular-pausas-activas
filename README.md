@@ -81,8 +81,8 @@ bienestar-vascular/
 npm test        # o: node --test
 ```
 
-## 📄 Licencia
-Este proyecto está licenciado bajo la licencia MIT. Consulta el archivo [`LICENSE`](LICENSE) para ver los términos completos.
+## 📄 Licencia y uso comercial
+El código de este proyecto se distribuye bajo la [PolyForm Noncommercial License 1.0.0](LICENSE). La licencia permite usos no comerciales según sus términos. Para consultar una licencia para uso comercial, contacta con [Alexandra Cáceres Ayala](mailto:emprender.canal@gmail.com).
 
 ## 🔒 Privacidad
 Toda la información se guarda **solo en tu dispositivo** (`localStorage` en la web, `chrome.storage.local` en la extensión). Sin cuentas, sin nube, sin seguimiento. Consulta la **[política de privacidad](https://alexandra-caceres-ayala.github.io/bienestar-vascular-pausas-activas/privacy.html)**.
@@ -95,6 +95,6 @@ Toda la información se guarda **solo en tu dispositivo** (`localStorage` en la 
 
 
 ### ☕ ¿Te resulta útil?
-Este proyecto es gratuito y de código abierto. Si quieres apoyar su mantenimiento, puedes invitarme un café:
+Si quieres apoyar su mantenimiento, puedes invitarme un café:
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/bienestarvascular)
